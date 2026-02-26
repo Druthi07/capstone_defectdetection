@@ -1,0 +1,39 @@
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+lib/
+
+# ── Large data / dataset files ─────────────────────────────────────────────
+data/
+mvtec_anomaly_detection/
+
+# ── Model weights ──────────────────────────────────────────────────────────
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# ── Results, outputs, zips ────────────────────────────────────────────────
+results/
+FINAL_PROJECT_OUTPUT/
+FINAL_PROJECT_OUTPUT.zip
+old_graph_versions/
+old_rca_reports/
+debug_outputs/
+failed_runs/
+intermediate_checkpoints/
+
+# ── Generated non-code files ──────────────────────────────────────────────
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.log
+*.tmp
+*.csv
+*.json
+*.yaml.bak

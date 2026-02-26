@@ -1,0 +1,11 @@
+# GNN Configuration
+# Stage 5: Target -> Link Prediction
+
+model: GAT
+layers: 3
+hidden_dim: 64
+dropout: 0.3
+optimizer: Adam
+lr: 0.001
+epochs: 200
+task: link_prediction
